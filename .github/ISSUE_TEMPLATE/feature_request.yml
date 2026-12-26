@@ -1,0 +1,31 @@
+name: Feature request
+description: Suggest an enhancement or new capability for the campus shuttle tracking platform.
+title: "[Feature]: "
+labels: ["enhancement", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for suggesting a feature! Please share how it helps students, drivers, or campus operations.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem statement
+      description: What limitation or workflow gap are you trying to solve?
+      placeholder: Students cannot see estimated arrival times when mobile data drops near the hostels.
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed solution
+      description: Describe the feature or behavior you would like to see.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Any workarounds or simpler options you thought about.
+    validations:
+      required: false
